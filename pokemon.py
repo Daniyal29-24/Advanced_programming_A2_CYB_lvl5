@@ -1,19 +1,3 @@
-# main.py
-"""
-Pokemon Data Explorer - A Tkinter Application
-Author: Student Name
-Date: January 2024
-
-This application uses the PokeAPI (https://pokeapi.co/) to retrieve and display
-Pokemon information. The application demonstrates OOP principles, event handling,
-multiple search options, and a multi-page GUI design.
-
-References:
-- PokeAPI Documentation: https://pokeapi.co/docs/v2
-- Tkinter Documentation: https://docs.python.org/3/library/tkinter.html
-- Code structure inspired by: Real Python Tkinter tutorials
-"""
-
 import tkinter as tk
 from tkinter import ttk, messagebox, scrolledtext
 import requests
@@ -914,4 +898,5 @@ def main():
     root.mainloop()
 
 if __name__ == "__main__":
+
     main()
